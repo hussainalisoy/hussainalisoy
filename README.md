@@ -1,7 +1,7 @@
 - 👋 Hi, I’m @hussainalisoy
-- 👀 I’m interested in coding.
-- 🌱 I’m currently learning HTML, CSS, Javascript
-- 💞️ I’m looking to collaborate on creating websites.
+- 👀 I’m interested in data analysis.
+- 🌱 I’m currently learning Python
+- 💞️ I’m looking to collaborate on analysing data.
 - 📫 How to reach me: hussain.alisoy@gmail.com
 
 <!---
